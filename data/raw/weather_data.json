@@ -1,0 +1,122 @@
+[
+    {
+        "city": "Delhi",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 18.9,
+            "relative_humidity_2m": 68,
+            "apparent_temperature": 19.6,
+            "precipitation": 0.0,
+            "wind_speed_10m": 1.7
+        }
+    },
+    {
+        "city": "Mumbai",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 28.9,
+            "relative_humidity_2m": 39,
+            "apparent_temperature": 28.6,
+            "precipitation": 0.0,
+            "wind_speed_10m": 9.5
+        }
+    },
+    {
+        "city": "Bengaluru",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 23.0,
+            "relative_humidity_2m": 69,
+            "apparent_temperature": 23.6,
+            "precipitation": 0.05,
+            "wind_speed_10m": 12.4
+        }
+    },
+    {
+        "city": "Chennai",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 27.6,
+            "relative_humidity_2m": 75,
+            "apparent_temperature": 30.7,
+            "precipitation": 0.0,
+            "wind_speed_10m": 15.7
+        }
+    },
+    {
+        "city": "Hyderabad",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 26.3,
+            "relative_humidity_2m": 55,
+            "apparent_temperature": 27.3,
+            "precipitation": 0.0,
+            "wind_speed_10m": 8.2
+        }
+    },
+    {
+        "city": "Kolkata",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 22.9,
+            "relative_humidity_2m": 69,
+            "apparent_temperature": 24.7,
+            "precipitation": 0.0,
+            "wind_speed_10m": 4.3
+        }
+    },
+    {
+        "city": "Pune",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 26.8,
+            "relative_humidity_2m": 28,
+            "apparent_temperature": 24.3,
+            "precipitation": 0.0,
+            "wind_speed_10m": 11.5
+        }
+    },
+    {
+        "city": "Jaipur",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 20.5,
+            "relative_humidity_2m": 50,
+            "apparent_temperature": 19.5,
+            "precipitation": 0.0,
+            "wind_speed_10m": 6.7
+        }
+    },
+    {
+        "city": "Ahmedabad",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 28.9,
+            "relative_humidity_2m": 27,
+            "apparent_temperature": 27.4,
+            "precipitation": 0.0,
+            "wind_speed_10m": 6.0
+        }
+    },
+    {
+        "city": "Chandigarh",
+        "weather": {
+            "time": "2026-12-02T17:45",
+            "interval": 900,
+            "temperature_2m": 17.2,
+            "relative_humidity_2m": 70,
+            "apparent_temperature": 17.1,
+            "precipitation": 0.0,
+            "wind_speed_10m": 4.4
+        }
+    }
+]
